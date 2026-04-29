@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SELAMI Multi Servizi | Eccellenza in Pulizie e Manutenzioni</title>
+    <meta name="description" content="SELAMI Multi Servizi: il tuo partner di fiducia a Cilavegna per pulizie professionali, giardinaggio, idraulica e ristrutturazioni. Qualità certificata e tempistiche garantite.">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <a href="#" class="logo">
+                <img src="assets/logo.png" alt="SELAMI Multi Servizi">
+            </a>
+            
+            <nav id="navMenu">
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#chi-siamo">Chi Siamo</a></li>
+                    <li><a href="#servizi">Servizi</a></li>
+                    <li><a href="#processo">Come Operiamo</a></li>
+                    <li><a href="#contatti">Contatti</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions" style="display: flex; align-items: center; gap: 20px;">
+                <a href="#contatti" class="header-cta">Richiedi Preventivo</a>
+                <div class="menu-toggle" id="mobileMenuBtn">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <img src="assets/hero.png" alt="Servizi Professionali" class="hero-bg">
+        <div class="container">
+            <h1>Tutto per la tua casa e azienda.<br>Un solo affidabile partner.</h1>
+            <p>Soluzioni complete e personalizzate per Cilavegna e il territorio, diventando il tuo punto di riferimento per ogni esigenza di manutenzione e cura.</p>
+            <div class="hero-btns">
+                <a href="#servizi" class="btn btn-primary">Esplora i Servizi</a>
+                <a href="#contatti" class="btn" style="color: white; border: 1px solid white; margin-left: 15px;" id="heroContactBtn">Contattaci Ora</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us -->
+    <section id="chi-siamo">
+        <div class="container">
+            <div class="about-grid" style="display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center;">
+                <div>
+                    <div class="section-title" style="text-align: left; margin-bottom: 32px;">
+                        <span>Chi Siamo</span>
+                        <h2>Benvenuti in <br>SELAMI Multi Servizi</h2>
+                    </div>
+                    <p style="font-size: 1.1rem; color: var(--text-muted); margin-bottom: 32px;">
+                        Offriamo soluzioni complete per ogni esigenza abitativa e aziendale. Con sede a Cilavegna (PV), siamo più di semplici fornitori; siamo il vostro affidabile punto di riferimento per il territorio.
+                    </p>
+                    <div class="info-item" style="display: flex; gap: 20px; margin-bottom: 20px;">
+                        <i class="fas fa-check-circle" style="color: var(--primary); font-size: 1.5rem; flex-shrink: 0;"></i>
+                        <div>
+                            <h4 style="color: var(--text-dark);">Presenza Locale</h4>
+                            <p style="color: var(--text-muted);">Radicati nel territorio di Cilavegna e provincia di Pavia.</p>
+                        </div>
+                    </div>
+                    <div class="info-item" style="display: flex; gap: 20px;">
+                        <i class="fas fa-check-circle" style="color: var(--primary); font-size: 1.5rem; flex-shrink: 0;"></i>
+                        <div>
+                            <h4 style="color: var(--text-dark);">Affidabilità Garantita</h4>
+                            <p style="color: var(--text-muted);">Ogni lavoro è seguito da esperti qualificati.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image" style="position: relative;">
+                    <img src="assets/hero.png" alt="Staff Selami" style="border-radius: 40px; box-shadow: var(--shadow-hover); width: 100%;">
+                    <div style="position: absolute; bottom: -20px; left: -20px; background: var(--primary); color: white; padding: 25px; border-radius: 20px; box-shadow: var(--shadow);">
+                        <h3 style="font-size: 2rem; margin: 0;">10+</h3>
+                        <p style="margin: 0; font-size: 0.9rem;">Anni di Esperienza</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Commitment -->
+    <section style="background: var(--secondary);">
+        <div class="container">
+            <div class="section-title">
+                <span>Il Nostro Impegno</span>
+                <h2>Qualità e Precisione <br>senza Compromessi</h2>
+            </div>
+            <div class="services-grid">
+                <div class="service-card" style="text-align: center;">
+                    <i class="fas fa-hand-holding-heart"></i>
+                    <h3>Cura e Precisione</h3>
+                    <p>Ogni intervento è eseguito con la massima attenzione ai minimi dettagli.</p>
+                </div>
+                <div class="service-card" style="text-align: center;">
+                    <i class="fas fa-shield-alt"></i>
+                    <h3>Materiali Certificati</h3>
+                    <p>Utilizziamo esclusivamente prodotti e materiali certificati di alta qualità.</p>
+                </div>
+                <div class="service-card" style="text-align: center;">
+                    <i class="fas fa-clock"></i>
+                    <h3>Tempistiche Certe</h3>
+                    <p>Rispettiamo rigorosamente i tempi di consegna concordati con il cliente.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section id="servizi">
+        <div class="container">
+            <div class="section-title">
+                <span>I Nostri Servizi</span>
+                <h2>Una Soluzione per Ogni Esigenza</h2>
+            </div>
+            <div class="services-grid">
+                <!-- Pulizie -->
+                <div class="service-card">
+                    <i class="fas fa-broom"></i>
+                    <h3>Pulizie Professionali</h3>
+                    <p>Pulizia profonda, ordinaria e straordinaria per residenze private e complessi industriali.</p>
+                    <ul>
+                        <li><i class="fas fa-check"></i> Civili e Industriali</li>
+                        <li><i class="fas fa-check"></i> Post-cantiere</li>
+                    </ul>
+                    <a href="#contatti" style="color: var(--primary); font-weight: 700;">Richiedi info →</a>
+                </div>
+                <!-- Manutenzione -->
+                <div class="service-card">
+                    <i class="fas fa-tools"></i>
+                    <h3>Manutenzione Stabili</h3>
+                    <p>Interventi regolari per mantenere l'efficienza di condomini, uffici e abitazioni singole.</p>
+                    <ul>
+                        <li><i class="fas fa-check"></i> Gestione condomini</li>
+                        <li><i class="fas fa-check"></i> Piccoli guasti</li>
+                    </ul>
+                    <a href="#contatti" style="color: var(--primary); font-weight: 700;">Richiedi info →</a>
+                </div>
+                <!-- Idraulica -->
+                <div class="service-card">
+                    <i class="fas fa-faucet"></i>
+                    <h3>Servizi Idraulici</h3>
+                    <p>Riparazione impianti, emergenze idrauliche e nuove installazioni certificate.</p>
+                    <ul>
+                        <li><i class="fas fa-check"></i> Pronto intervento</li>
+                        <li><i class="fas fa-check"></i> Nuovi impianti</li>
+                    </ul>
+                    <a href="#contatti" style="color: var(--primary); font-weight: 700;">Richiedi info →</a>
+                </div>
+                <!-- Ristrutturazioni -->
+                <div class="service-card">
+                    <i class="fas fa-hammer"></i>
+                    <h3>Ristrutturazioni</h3>
+                    <p>Interventi di restyling interno ed esterno per valorizzare i vostri spazi immobiliari.</p>
+                    <ul>
+                        <li><i class="fas fa-check"></i> Bagni e cucine</li>
+                        <li><i class="fas fa-check"></i> Pavimentazioni</li>
+                    </ul>
+                    <a href="#contatti" style="color: var(--primary); font-weight: 700;">Richiedi info →</a>
+                </div>
+                <!-- Giardinaggio -->
+                <div class="service-card">
+                    <i class="fas fa-leaf"></i>
+                    <h3>Cura del Verde</h3>
+                    <p>Progettazione e manutenzione completa di giardini, parchi e aree verdi aziendali.</p>
+                    <ul>
+                        <li><i class="fas fa-check"></i> Sfalcio erba</li>
+                        <li><i class="fas fa-check"></i> Potature esperte</li>
+                    </ul>
+                    <a href="#contatti" style="color: var(--primary); font-weight: 700;">Richiedi info →</a>
+                </div>
+                <!-- Tinteggiatura -->
+                <div class="service-card">
+                    <i class="fas fa-paint-roller"></i>
+                    <h3>Tinteggiature</h3>
+                    <p>Finiture di pregio per interni ed esterni, utilizzando pitture ecologiche e resistenti.</p>
+                    <ul>
+                        <li><i class="fas fa-check"></i> Pitture moderne</li>
+                        <li><i class="fas fa-check"></i> Cappotti termici</li>
+                    </ul>
+                    <a href="#contatti" style="color: var(--primary); font-weight: 700;">Richiedi info →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Us -->
+    <section>
+        <div class="container">
+            <div class="info-box">
+                <div class="info-item">
+                    <h4><i class="fas fa-user-tie"></i> Unico Referente</h4>
+                    <p>Gestiamo tutto noi dall'inizio alla fine. Massima comodità.</p>
+                </div>
+                <div class="info-item">
+                    <h4><i class="fas fa-file-invoice-dollar"></i> Trasparenza</h4>
+                    <p>Preventivi chiari e senza sorprese. Paghi solo il concordato.</p>
+                </div>
+                <div class="info-item">
+                    <h4><i class="fas fa-map-marked-alt"></i> Radicamento</h4>
+                    <p>Siamo di Cilavegna. Conosciamo le esigenze del territorio.</p>
+                </div>
+                <div class="info-item">
+                    <h4><i class="fas fa-star"></i> Risultato</h4>
+                    <p>Lavoriamo finché non sei pienamente soddisfatto del risultato.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Processo -->
+    <section id="processo" style="background: var(--secondary);">
+        <div class="container">
+            <div class="section-title">
+                <span>Il Nostro Metodo</span>
+                <h2>Semplice, Chiaro, Efficace</h2>
+            </div>
+            <div class="process-grid">
+                <div class="process-step">
+                    <div class="step-number">1</div>
+                    <h4>Contatto</h4>
+                    <p>Inviaci una richiesta o chiamaci.</p>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">2</div>
+                    <h4>Sopralluogo</h4>
+                    <p>Controllo gratuito senza impegno.</p>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">3</div>
+                    <h4>Preventivo</h4>
+                    <p>Proposta chiara e dettagliata.</p>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">4</div>
+                    <h4>Esecuzione</h4>
+                    <p>Lavoro a regola d'arte garantito.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section>
+        <div class="container">
+            <div class="section-title">
+                <span>Dicono di Noi</span>
+                <h2>Fiducia Certificata</h2>
+            </div>
+            <div class="services-grid">
+                <div class="service-card" style="border: none; background: #f8f9fa;">
+                    <div class="stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p style="font-style: italic; color: var(--text-muted);">"Professionali e puntuali. La pulizia della mia azienda è tornata a splendere."</p>
+                    <h4 style="margin-top: 24px; color: var(--primary);">Marco Rossi</h4>
+                </div>
+                <div class="service-card" style="border: none; background: #f8f9fa;">
+                    <div class="stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p style="font-style: italic; color: var(--text-muted);">"Intervento idraulico veloce e risolutivo. Hanno salvato il mio weekend!"</p>
+                    <h4 style="margin-top: 24px; color: var(--primary);">Anna Bianchi</h4>
+                </div>
+                <div class="service-card" style="border: none; background: #f8f9fa;">
+                    <div class="stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p style="font-style: italic; color: var(--text-muted);">"Hanno trasformato il mio giardino in un paradiso. Lavoro eccellente."</p>
+                    <h4 style="margin-top: 24px; color: var(--primary);">Luigi Verdi</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section style="background: var(--text-dark); color: white;">
+        <div class="container">
+            <div class="section-title" style="text-align: left;">
+                <span style="color: var(--primary-light);">FAQ</span>
+                <h2 style="color: white;">Domande Frequenti</h2>
+            </div>
+            <div class="faq-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 40px;">
+                <div>
+                    <h4 style="margin-bottom: 15px; color: var(--primary-light);">Emergenze fuori orario?</h4>
+                    <p style="opacity: 0.8; font-size: 0.9rem;">Interveniamo nel minor tempo tecnico possibile per emergenze idrauliche o manutentive critiche.</p>
+                </div>
+                <div>
+                    <h4 style="margin-bottom: 15px; color: var(--primary-light);">Materiali inclusi?</h4>
+                    <p style="opacity: 0.8; font-size: 0.9rem;">Sì, utilizziamo prodotti professionali certificati già inclusi in ogni preventivo.</p>
+                </div>
+                <div>
+                    <h4 style="margin-bottom: 15px; color: var(--primary-light);">Costo sopralluogo?</h4>
+                    <p style="opacity: 0.8; font-size: 0.9rem;">Il sopralluogo tecnico è completamente gratuito e senza alcun impegno per il cliente.</p>
+                </div>
+                <div>
+                    <h4 style="margin-bottom: 15px; color: var(--primary-light);">Area operativa?</h4>
+                    <p style="opacity: 0.8; font-size: 0.9rem;">Copriamo Cilavegna, Vigevano, Mortara e tutta la provincia di Pavia.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form -->
+    <section id="contatti">
+        <div class="container">
+            <div class="contact-grid" style="display: grid; grid-template-columns: 1fr 1.2fr; gap: 80px; align-items: start;">
+                <div>
+                    <div class="section-title" style="text-align: left; margin-bottom: 32px;">
+                        <span>Contatti</span>
+                        <h2>Preventivo Gratuito</h2>
+                    </div>
+                    
+                    <div style="margin-bottom: 25px;">
+                        <h4 style="margin-bottom: 8px;"><i class="fas fa-phone-alt" style="color: var(--primary); margin-right: 15px;"></i> Telefono</h4>
+                        <p><a href="tel:+393382231548" style="font-size: 1.2rem; font-weight: 600;">+39 338 2231548</a></p>
+                    </div>
+                    <div style="margin-bottom: 25px;">
+                        <h4 style="margin-bottom: 8px;"><i class="fas fa-envelope" style="color: var(--primary); margin-right: 15px;"></i> Email</h4>
+                        <p><a href="mailto:mservizinsc.selami@libero.it">mservizinsc.selami@libero.it</a></p>
+                    </div>
+                    <div style="margin-bottom: 25px;">
+                        <h4 style="margin-bottom: 8px;"><i class="fas fa-map-marker-alt" style="color: var(--primary); margin-right: 15px;"></i> Indirizzo</h4>
+                        <p>Via Gramsci, 34, 27024 Cilavegna (PV)</p>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" placeholder="Nome e Cognome" required>
+                        </div>
+                        <div class="form-row" style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+                            <div class="form-group">
+                                <input type="email" placeholder="Email" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="tel" placeholder="Telefono" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <select required>
+                                <option value="">Servizio richiesto?</option>
+                                <option value="pulizie">Pulizie</option>
+                                <option value="manutenzione">Manutenzione</option>
+                                <option value="idraulica">Idraulica</option>
+                                <option value="giardinaggio">Giardinaggio</option>
+                                <option value="ristrutturazioni">Ristrutturazioni</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <textarea rows="4" placeholder="Messaggio..."></textarea>
+                        </div>
+                        <div class="form-group" style="display: flex; align-items: flex-start; gap: 10px;">
+                            <input type="checkbox" id="privacy" required style="width: 18px; height: 18px; margin-top: 4px;">
+                            <label for="privacy" style="font-size: 0.8rem; color: var(--text-muted);">Accetto il trattamento dei dati (GDPR)</label>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">Invia Richiesta</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 40px; margin-bottom: 40px; text-align: left;">
+                <div>
+                    <img src="assets/logo.png" alt="Selami" style="height: 40px; filter: brightness(0) invert(1); margin-bottom: 20px;">
+                    <p style="opacity: 0.7; font-size: 0.9rem;">Cura e manutenzione professionale per ogni ambiente a Cilavegna e dintorni.</p>
+                </div>
+                <div>
+                    <h4 style="margin-bottom: 20px;">Link Rapidi</h4>
+                    <ul style="opacity: 0.7; font-size: 0.9rem;">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#chi-siamo">Chi Siamo</a></li>
+                        <li><a href="#servizi">Servizi</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 style="margin-bottom: 20px;">Area</h4>
+                    <p style="opacity: 0.7; font-size: 0.9rem;">Cilavegna, Vigevano, Mortara e provincia di Pavia.</p>
+                </div>
+            </div>
+            <div style="border-top: 1px solid rgba(255,255,255,0.1); padding-top: 25px; text-align: center; font-size: 0.8rem; opacity: 0.5;">
+                <p>© 2026 SELAMI Multi Servizi | P. IVA: 03031310182</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Widget -->
+    <a href="https://wa.me/393382231548" class="whatsapp-widget" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
